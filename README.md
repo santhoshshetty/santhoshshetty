@@ -7,21 +7,6 @@
 
 - 📫 How to reach me **santhoshshetty58@gmail.com**
 
-- 📄 Know about my experiences https://drive.google.com/file/d/1NnttTS0CV4qJH1D8gCNZw0EpWaA3NGmC/view?usp=drive_link
-
-### Featured Blog Posts
-Check out some of my latest blog posts where I explore various topics related to testing, automation, and software development:
-
-- [Testing Made Easy: Chrome for Testing and Selenium Manager Join Forces](https://medium.com/@santhoshshetty58/testing-made-easy-chrome-for-testing-and-selenium-manager-join-forces-3e610764bc4a)
-- [Appium: Groundbreaking Changes](https://medium.com/@santhoshshetty58/appium-groundbreaking-changes-e996d6de8139)
-- [Setting up Appium 2.0 Made Simple: Your Step-by-Step Guide](https://medium.com/@santhoshshetty58/setting-up-appium-2-0-made-simple-your-step-by-step-guide-7ebe13e57669)
-- [Assertions Simplified](https://medium.com/@santhoshshetty58/assertions-simplified-63a0f0b52952)
-- [Contract Testing Using Pact](https://medium.com/@santhoshshetty58/contract-testing-using-pact-a0caddc08bed)
-- [WebDriver BiDi: The Game Changer](https://medium.com/@santhoshshetty58/webdriver-bidi-the-game-changer-603bb2d51831)
-- [GitHub Copilot: Revolutionizing Coding with AI Assistance](https://medium.com/@santhoshshetty58/gitub-copilot-revolutionizing-coding-with-ai-assistance-bef2b8b4a291)
-
-Explore these insightful articles to learn more about cutting-edge technologies and best practices in the world of software development and testing.
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/santhoshshetty58/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/santhoshshetty58/" height="30" width="40" /></a>
